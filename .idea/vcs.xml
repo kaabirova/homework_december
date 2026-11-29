@@ -2,5 +2,7 @@
 <project version="4">
   <component name="VcsDirectoryMappings">
     <mapping directory="" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/lessons_april/lessons_26042026/npm-practice/src/ono-vam-nado" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/ono-vam-nado" vcs="Git" />
   </component>
 </project>
